@@ -1,0 +1,9 @@
+numpy
+opencv-python
+onnxruntime
+rtmlib
+streamlit
+plotly
+pandas
+imageio
+imageio-ffmpeg
