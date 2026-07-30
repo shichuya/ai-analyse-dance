@@ -9,6 +9,7 @@ test_output/
 *.mp4
 *.avi
 *.mov
+practice_history.json
 
 # IDE / 系统
 .idea/

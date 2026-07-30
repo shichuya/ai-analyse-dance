@@ -7,3 +7,7 @@ plotly
 pandas
 imageio
 imageio-ffmpeg
+dtaidistance
+librosa
+reportlab
+scipy
